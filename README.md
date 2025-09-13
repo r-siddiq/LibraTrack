@@ -19,28 +19,39 @@ Core library domain model for a simple library system: **Books**, **Shelves**, a
 LibraTrack/
 ├── gradle/
 │   └── wrapper/
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
 ├── src/
 │   ├── main/
+│   │   └── java/
+│   │       ├── Utilities/
+│   │       │   └── Code.java
+│   │       ├── Book.java
+│   │       ├── Library.java
+│   │       ├── Reader.java
+│   │       └── Shelf.java
 │   └── test/
-├── ...
-```
+│       └── java/
+│           ├── BookTest.java
+│           ├── LibraryTest.java
+│           ├── ReaderTest.java
+│           └── ShelfTest.java
+├── .gitignore
+├── badBooks0.csv
+├── badBooks1.csv
+├── badReader0.csv
+├── badReader1.csv
+├── badShelves0.csv
+├── badShelves1.csv
+├── build.gradle
+├── gradlew
+├── gradlew.bat
+├── Library00.csv
+├── Library01.csv
+├── Library02.csv
+├── README.md
+└── settings.gradle
 
-```
-java/
-├── Utilities/
-│   └── Code.java
-├── Book.java
-├── Library.java
-├── Reader.java
-└── Shelf.java
-```
-
-```
-java/
-├── BookTest.java
-├── LibraryTest.java
-├── ReaderTest.java
-└── ShelfTest.java
 ```
 
 ## Build & Test
